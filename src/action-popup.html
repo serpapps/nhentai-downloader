@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Downloader for NHentai</title>
+    <style id="serp-auth-boot-css">
+      #activationSection {
+        display: none !important;
+      }
+
+      #activationSection[data-serp-auth-ui="1"] {
+        display: block !important;
+      }
+    </style>
+    <script src="site-config.js"></script>
+    <link rel="stylesheet" href="styles/styles.css" />
+    <link rel="stylesheet" href="styles/popup-enhanced.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>Downloader for NHentai</h1>
+      </div>
+
+      <div id="trialBanner" class="trial-banner hidden"></div>
+
+      <div id="activationSection" class="activation-section"></div>
+
+      <div id="mainContent" class="main-content hidden">
+        <div class="status info">
+          Activate the extension to open the NHentai side panel.
+        </div>
+      </div>
+    </div>
+
+    <script src="logger.js"></script>
+    <script type="module" src="auth.js"></script>
+    <script defer src="auth-ui.js"></script>
+    <script defer src="trial-banner.js"></script>
+  </body>
+</html>
